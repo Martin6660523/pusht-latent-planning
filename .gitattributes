@@ -1,0 +1,9 @@
+# Keep the frozen experiment byte-for-byte reproducible on Windows and Linux.
+* -text
+*.png binary
+*.mp4 binary
+*.gz binary
+*.npz binary
+media/replay.html -diff linguist-generated=true
+Results/*.csv linguist-generated=true
+

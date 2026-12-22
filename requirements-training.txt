@@ -1,0 +1,4 @@
+# Install the desired torch 2.8.0 build first (see docs/TRAINING.md).
+-r requirements.txt
+torch==2.8.0
+filelock==3.18.0

@@ -1,0 +1,19 @@
+# Simulator and live planning, Linux x86-64 / Python 3.12.
+# The offline table verifier uses the Python standard library only.
+# Versions from the training runtime. The formal runner also pinned
+# gym-pusht, gymnasium, pymunk and threadpoolctl in its deployment bundle.
+numpy==2.3.2
+gym-pusht==0.1.8
+gymnasium==1.2.2
+pymunk==6.11.1
+pygame==2.6.1
+shapely==2.1.2
+opencv-python==4.11.0.86
+cloudpickle==3.1.2
+Farama-Notifications==0.0.4
+typing-extensions==4.14.1
+cffi==1.17.1
+threadpoolctl==3.6.0
+setuptools==69.5.1
+# Portable wheel pin for the trainer's machine-local pycparser package.
+pycparser==2.23
