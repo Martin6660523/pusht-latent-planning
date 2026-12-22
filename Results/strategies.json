@@ -1,0 +1,13 @@
+{
+  "query_count": {
+    "E": 210,
+    "B": 25,
+    "D": 5,
+    "C": 6,
+    "A": 1
+  },
+  "episodes": {
+    "direct_only": 177,
+    "at_least_one_subgoal": 23
+  }
+}
